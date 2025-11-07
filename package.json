@@ -1,0 +1,15 @@
+{
+  "name": "cem",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "cem": "cem analyze"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@custom-elements-manifest/analyzer": "^0.11.0"
+  },
+  "customElements": "custom-elements.json"
+}
